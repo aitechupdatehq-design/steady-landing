@@ -16,34 +16,35 @@
       :root {
         color-scheme: light dark;
         --bg: #faf5ef;
-        --surface: #ffffff;
-        --surface-alt: #f3e9e2;
-        --text: #2b1220;
+        --surface: #fffcf8;
+        --surface-alt: #fbe7dd;
+        --text: #211a16;
         --dim: #7d5f6e;
-        --border: #e6d5cc;
+        --border: #e7d6cb;
         --accent: #e85d3d;
         --on-accent: #ffffff;
-        --plum: #3d1526;
+        --plum: #211a16;
         --on-plum: #faf5ef;
-        --sage: #5c7261;
+        --sage: #93ac9a;
         --radius: 14px;
         --error: #b3371c;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #22101b;
-          --surface: #301826;
-          --surface-alt: #3a1e30;
-          --text: #f7ecef;
-          --dim: #c4a3b2;
-          --border: #4c2a3e;
+          --bg: #211a16;
+          --surface: #2e2620;
+          --surface-alt: #3b3129;
+          --text: #faf5ef;
+          --dim: #9a7b8b;
+          --border: #4c3f35;
           --accent: #f0704f;
-          --on-accent: #2b0f05;
-          --plum: #180a12;
-          --on-plum: #f7ecef;
-          --sage: #93ac9a;
-          --error: #ffb4a2;
+          --on-accent: #211a16;
+          --plum: #181210;
+          --on-plum: #faf5ef;
+          --sage: #8fae99;
+          --error: #e89a86;
         }
+        .band-plum .wl-error { color: #e89a86; }
       }
 
       * { box-sizing: border-box; }
@@ -64,7 +65,8 @@
       @media (min-width: 640px) { .wrap { padding-left: 2rem; padding-right: 2rem; } }
 
       .band-plum { background: var(--plum); color: var(--on-plum); }
-      .brand { padding-top: 1.25rem; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; }
+      .brand { padding-top: 1.25rem; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; display: flex; align-items: center; gap: 0.625rem; }
+      .brand-icon { width: 2.25rem; height: 2.25rem; border-radius: 22%; }
 
       .hero-grid { display: grid; gap: 2.5rem; align-items: center; margin-top: 2rem; padding-bottom: 2.5rem; }
       @media (min-width: 1024px) { .hero-grid { grid-template-columns: 1fr 1fr; } }
@@ -195,7 +197,7 @@
     <!-- ================= Hero ================= -->
     <header class="band-plum hero">
       <div class="wrap">
-        <p class="brand serif">Steady</p>
+        <p class="brand serif"><img class="brand-icon" src="./assets/icon.webp" alt="" />Steady</p>
 
         <div class="hero-grid">
           <div>
@@ -278,7 +280,7 @@
             <span class="icon-chip chip-rule icon-24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg></span>
             <div>
               <h3 class="item-title serif">Three conversations, maximum</h3>
-              <p class="item-body">No collecting matches. If a chat goes quiet, the slot frees up for someone who'll answer. Ghosting dies by design.</p>
+              <p class="item-body">No collecting matches. And when a chat isn't right, you can end it yourself — right from the conversation, no penalty — and the slot frees up for someone who'll answer. Ghosting dies by design.</p>
             </div>
           </div>
           <div class="rule">
@@ -291,22 +293,22 @@
           <div class="rule">
             <span class="icon-chip chip-rule icon-24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg></span>
             <div>
-              <h3 class="item-title serif">Verified humans only</h3>
-              <p class="item-body">Selfie plus ID check before your first match — and a recent verified selfie on every profile. No bots, no catfish, no photos from a decade ago.</p>
+              <h3 class="item-title serif">Real people, recent selfies</h3>
+              <p class="item-body">Before your first match you take a live selfie in the app, and every profile carries a recent one. No bots, no catfish, no photos from a decade ago. A full photo-ID check is planned for launch — the selfie check is what's in place today.</p>
             </div>
           </div>
           <div class="rule">
             <span class="icon-chip chip-rule icon-24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
             <div>
-              <h3 class="item-title serif">First dates, planned safely</h3>
-              <p class="item-body">Check in to your date in the app, share your plan with a friend, and tap “I'm home safe” when you're back. Built in, not an afterthought.</p>
+              <h3 class="item-title serif">First dates, planned in the app</h3>
+              <p class="item-body">Every plan is made inside Steady — a public place, a set time, something low-pressure like a coffee or a walk. The details are agreed before you meet, not improvised in a chat thread.</p>
             </div>
           </div>
           <div class="rule">
             <span class="icon-chip chip-rule icon-24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg></span>
             <div>
               <h3 class="item-title serif">One flat price, honestly sold</h3>
-              <p class="item-body">No boosts, no pay-to-be-seen, no subscription traps. Steady Plus is one flat price for extra matches and goal filters — and cancelling takes two taps.</p>
+              <p class="item-body">Matching is free. Steady Plus — extra matches per day and finer goal filters — is one flat price, the same for everyone, cancellable in two taps. No boosts, no pay-to-be-seen, ever.</p>
             </div>
           </div>
         </div>
@@ -330,15 +332,15 @@
           </article>
           <article class="card">
             <h3 class="serif"><span class="icon-chip chip-card icon-20"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="17" x2="22" y1="8" y2="13"/><line x1="22" x2="17" y1="8" y2="13"/></svg></span>Ghosting</h3>
-            <p>People vanish because they have forty other conversations. Steady caps you at three active ones, and matches expire after 24 hours — reply, or the slot goes to someone who will.</p>
+            <p>People vanish because they have forty other conversations. Steady caps you at three active ones, matches expire after 24 hours, and anyone can end a conversation cleanly — no penalty — instead of fading out.</p>
           </article>
           <article class="card">
             <h3 class="serif"><span class="icon-chip chip-card icon-20"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Fake profiles and bots</h3>
-            <p>Every Steady member passes a selfie and ID check before their first match. If a profile exists, a real, verified person is behind it.</p>
+            <p>Every Steady member takes a live selfie in the app before their first match, and every profile carries a recent one. If a profile exists, a real person is behind it — and a photo-ID check is planned for launch to raise the bar further.</p>
           </article>
           <article class="card">
             <h3 class="serif"><span class="icon-chip chip-card icon-20"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg></span>Catfish photos from years ago</h3>
-            <p>Every profile carries a recent verified selfie, taken in the app. The person who shows up is the person in the photo.</p>
+            <p>Every profile carries a recent selfie, taken live in the app. The person who shows up is the person in the photo.</p>
           </article>
           <article class="card">
             <h3 class="serif"><span class="icon-chip chip-card icon-20"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></svg></span>Profiles that are all looks</h3>
@@ -350,7 +352,7 @@
           </article>
           <article class="card">
             <h3 class="serif"><span class="icon-chip chip-card icon-20"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>First dates that don't feel safe</h3>
-            <p>Steady plans dates in public places, lets you check in from the app, share your plan with a friend, and tap “I'm home safe” afterwards.</p>
+            <p>Steady's plans are built around public, low-pressure places — a coffee, a walk, a market — with the time and place agreed in the app before you meet. Easy to leave, easy to extend.</p>
           </article>
           <article class="card">
             <h3 class="serif"><span class="icon-chip chip-card icon-20"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></svg></span>Algorithms designed to keep you single</h3>
@@ -358,7 +360,7 @@
           </article>
           <article class="card">
             <h3 class="serif"><span class="icon-chip chip-card icon-20"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span>Creepy exact location tracking</h3>
-            <p>Steady shows neighbourhood-level distance only — never a live “300 metres away” readout that follows you around.</p>
+            <p>Steady shows your neighbourhood — never your exact location, and never a live “300 metres away” readout that follows you around. You choose whether even your neighbourhood shows.</p>
           </article>
           <article class="card">
             <h3 class="serif"><span class="icon-chip chip-card icon-20"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></span>Subscription traps and impossible cancellation</h3>
@@ -418,21 +420,21 @@
             <span class="icon-chip chip-rule icon-24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg></span>
             <div>
               <h3 class="item-title serif">A money-style snapshot</h3>
-              <p class="item-body">Optionally share how you handle money — saver or spender, renting or saving to buy. It stays private until you match, because shared financial goals are compatibility, not small talk.</p>
+              <p class="item-body">Optionally share how you handle money — saver or spender, renting or saving to buy. It stays hidden until you've both accepted the match, because shared financial goals are compatibility, not small talk.</p>
             </div>
           </div>
           <div class="rule">
             <span class="icon-chip chip-rule icon-24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><path d="M21 13V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h8"/><path d="M3 10h18"/><path d="M16 19h6"/><path d="M19 16v6"/></svg></span>
             <div>
               <h3 class="item-title serif">The nudge</h3>
-              <p class="item-body">When a conversation is going well but going in circles, Steady steps in and proposes the date plan itself. Talking is not the point. Meeting is.</p>
+              <p class="item-body">After about twenty messages back and forth, Steady steps in and proposes the date plan itself. Talking is not the point. Meeting is.</p>
             </div>
           </div>
           <div class="rule">
             <span class="icon-chip chip-rule icon-24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></span>
             <div>
               <h3 class="item-title serif">One second chance</h3>
-              <p class="item-body">Passed on someone too fast? One passed match can come back once, a week later — in case the timing was wrong, not the person. Just one, so it stays a decision, not a deck.</p>
+              <p class="item-body">Passed on someone too fast? One passed match can come back once — in case the timing was wrong, not the person. Just one, so it stays a decision, not a deck.</p>
             </div>
           </div>
           <div class="rule">
@@ -463,8 +465,8 @@
               Accept it, adjust it, or pass. The first real conversation happens in person.
             </p>
             <p>
-              And because the plan is in the app, it's easy to keep it safe: public places, a friend
-              who knows where you'll be, a check-in when you arrive and when you're home.
+              And because the plan is made in the app, the details are settled before you meet: a
+              public place, a time, something low-pressure that's easy to leave and easy to extend.
             </p>
           </div>
         </div>
@@ -500,7 +502,7 @@
           </div>
           <div>
             <h3 class="item-title serif" style="margin-top:0">How does verification work?</h3>
-            <p class="item-body">Before your first match, you take a selfie in the app and confirm it against a photo ID. Every profile shows a recent verified selfie, so the person you meet is the person you matched.</p>
+            <p class="item-body">Before your first match, you take a live selfie in the app, and every profile shows a recent one — so the person you meet is the person you matched. A full photo-ID check is planned for launch; the selfie check is what's in place today.</p>
           </div>
         </div>
       </section>
